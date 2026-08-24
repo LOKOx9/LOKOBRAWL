@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOKO BRAWL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">LOKO<span>BRAWL</span></div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#brawlers">Brawlers</a>
+    <a href="#modes">Modes</a>
+    <a href="#guides">الأدلة</a>
+    <a href="#tier">Tier List</a>
+  </nav>
+  <button id="themeBtn" aria-label="تغيير المظهر">☀️</button>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <p class="small-title">WELCOME TO</p>
+    <h1>LOKO <span>BRAWL</span></h1>
+    <p>موسوعة Brawl Stars: شخصيات، أنماط، خرائط، استراتيجيات وأدلة للفوز.</p>
+    <div class="hero-buttons">
+      <a href="#brawlers" class="main-btn">اكتشف الـBrawlers</a>
+      <a href="#guides" class="second-btn">كيف أفوز؟</a>
+    </div>
+  </div>
+</section>
+
+<section id="brawlers" class="section">
+  <div class="section-title"><p>EXPLORE</p><h2>🥊 BRAWLERS</h2></div>
+  <div class="search-box"><input id="search" type="text" placeholder="🔍 ابحث عن Brawler أو فئة..."></div>
+  <div id="brawlerGrid" class="brawler-grid"></div>
+</section>
+
+<section id="modes" class="section dark-section">
+  <div class="section-title"><p>GAMEPLAY</p><h2>🎮 GAME MODES</h2></div>
+  <div id="modeGrid" class="mode-grid"></div>
+</section>
+
+<section id="guides" class="section">
+  <div class="section-title"><p>MASTER THE GAME</p><h2>🧠 كيف تفوز؟</h2></div>
+  <div id="guideGrid" class="guide-grid"></div>
+</section>
+
+<section id="tier" class="section dark-section">
+  <div class="section-title"><p>RANKINGS</p><h2>📊 TIER LIST</h2></div>
+  <div class="filters">
+    <select id="tierFilter"><option value="all">كل الفئات</option><option value="S">S</option><option value="A">A</option><option value="B">B</option><option value="C">C</option></select>
+  </div>
+  <div id="tierGrid" class="tier-grid"></div>
+</section>
+
+<footer>
+  <div class="logo">LOKO<span>BRAWL</span></div>
+  <p>Fan-made community project — not affiliated with Supercell.</p>
+  <p>© 2026 LOKO BRAWL</p>
+</footer>
+
+<div id="modal" class="modal" aria-hidden="true">
+  <div class="modal-content">
+    <button class="close" onclick="closeModal()">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
